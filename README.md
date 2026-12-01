@@ -2,6 +2,8 @@
 
 This is the Django REST Framework API for the WMS take-home. The overview, design and AI-usage documents are in the UI repository: https://github.com/devangpatel440/wms-web (see `README.md`, `DESIGN.md` and `AI_USAGE.md` there).
 
+**Hosted API:** https://wps-api-indol.vercel.app (health check: https://wps-api-indol.vercel.app/health/), used by the hosted UI at https://wms-web-five.vercel.app.
+
 ## Supported runtime
 
 - **Python 3.12.** Python 3.11 also works. Dependencies are pinned in `requirements.txt`: Django 5.2 LTS, DRF 3.16, django-cors-headers, dj-database-url and psycopg 3.
