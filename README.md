@@ -1,6 +1,6 @@
 # Warehouse Management System: API
 
-This is the Django REST Framework API for the WMS take-home. The overview, design and AI-usage documents are in the UI repository: https://github.com/OWNER/wms-web (see `README.md`, `DESIGN.md` and `AI_USAGE.md` there).
+This is the Django REST Framework API for the WMS take-home. The overview, design and AI-usage documents are in the UI repository: https://github.com/devangpatel440/wms-web (see `README.md`, `DESIGN.md` and `AI_USAGE.md` there).
 
 ## Supported runtime
 
